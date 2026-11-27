@@ -4,6 +4,10 @@
 
 macOS用デスクトップアプリ
 
+## ダウンロード
+
+[Glow-Ai-451.zip](https://github.com/monokano/Glow-Ai/releases/download/4.5.1/Glow-Ai-451.zip)
+
 ## 用途
 
 Glow Ai は、Adobe Illustrator ファイル（.ai / .ait / .eps）を、そのファイルが作成されたバージョンの Illustrator で自動的に開くユーティリティアプリです。
