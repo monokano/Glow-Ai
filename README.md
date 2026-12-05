@@ -1,5 +1,7 @@
 ![Glow Ai icon](img/icon.png)
 
+**日本語** | [English](README.en.md)
+
 # Glow Ai
 
 macOS用デスクトップアプリ
