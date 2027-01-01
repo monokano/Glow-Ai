@@ -8,7 +8,7 @@ A desktop app for macOS
 
 ## Download
 
-[Glow-Ai-451.zip](https://github.com/monokano/Glow-Ai/releases/download/4.5.1/Glow-Ai-451.zip)
+[Glow-Ai-452.zip](https://github.com/monokano/Glow-Ai/releases/download/4.5.2/Glow-Ai-452.zip)
 <br>[Release notes](https://github.com/monokano/Glow-Ai/releases)
 
 ## What it does

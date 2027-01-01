@@ -8,7 +8,7 @@ macOS用デスクトップアプリ
 
 ## ダウンロード
 
-[Glow-Ai-451.zip](https://github.com/monokano/Glow-Ai/releases/download/4.5.1/Glow-Ai-451.zip)
+[Glow-Ai-452.zip](https://github.com/monokano/Glow-Ai/releases/download/4.5.2/Glow-Ai-452.zip)
 <br>[更新内容](https://github.com/monokano/Glow-Ai/releases)
 
 ## 用途
